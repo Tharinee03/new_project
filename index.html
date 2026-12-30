@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#031826">
+  <title>Ocean Movie Search</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header"><a href="index.html">Ocean Movie Search</a></header>
+  <main>
+    <section class="intro-banner" aria-label="Ocean movie collection">
+      <div class="intro-content">
+        <p>Explore stories beneath the surface</p>
+        <h1>Find a movie</h1>
+      </div>
+    </section>
+    <input id="search" type="search" placeholder="Type a movie name, e.g. Batman" aria-label="Movie name" autofocus>
+    <div class="tools">
+      <label><input id="tamil" type="checkbox"> Tamil movies only</label>
+      <label>Sort <select id="sort">
+        <option value="">Default</option>
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+      </select></label>
+      <button id="favs" type="button">My favourites</button>
+      <button id="home" type="button">Popular Tamil picks</button>
+      <button id="new" type="button">New releases</button>
+      <button id="english" type="button">English picks</button>
+      <button id="surprise" type="button">Surprise me</button>
+      <button id="recent" type="button">Recently viewed</button>
+      <button id="tamil500" type="button">Recent Tamil 500</button>
+    </div>
+    <div class="tools">
+      <label>Genre <select id="genre"><option value="">Any</option><option>Action</option><option>Comedy</option><option>Crime</option><option>Drama</option><option>Romance</option><option>Thriller</option><option>Horror</option><option>Sci-Fi</option><option>Adventure</option></select></label>
+      <input id="actor" type="search" placeholder="Actor name, e.g. Vijay" aria-label="Actor name">
+      <button id="find" type="button">Find films</button>
+    </div>
+    <p id="status" aria-live="polite">Type a movie name to search.</p>
+    <div id="results" class="grid"></div>
+    <button id="more" type="button" hidden>Load more</button>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
